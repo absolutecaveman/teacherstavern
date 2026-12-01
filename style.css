@@ -335,3 +335,71 @@ footer {
 
     margin-bottom: 1rem;
 }
+.contact-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+
+    gap: 3rem;
+
+    padding: 4rem 8%;
+}
+
+.contact-form-section,
+.contact-info-section {
+    background-color: white;
+
+    padding: 2rem;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-top: 1rem;
+    margin-bottom: .5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: .75rem;
+
+    border: 2px solid var(--accent);
+
+    border-radius: 8px;
+
+    font-family: "DM Sans", sans-serif;
+}
+
+.submit-button {
+    margin-top: 1.5rem;
+
+    background-color: var(--primary);
+
+    color: var(--secondary);
+
+    border: none;
+
+    padding: 1rem;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-family: "DM Sans", sans-serif;
+}
+
+.submit-button:hover {
+    background-color: var(--accent);
+}
+
+.contact-info-section p {
+    margin-top: 1.5rem;
+
+    line-height: 1.8;
+}
