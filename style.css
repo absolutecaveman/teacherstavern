@@ -404,3 +404,59 @@ footer {
 
     line-height: 1.8;
 }
+.products-section {
+    background-color: var(--secondary);
+
+    padding: 4rem 5%;
+}
+
+.product-grid {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 2rem;
+}
+
+.product {
+    flex: 1;
+
+    text-align: center;
+}
+
+.product img {
+    width: 200px;
+    height: 200px;
+
+    object-fit: cover;
+
+    margin-bottom: 1rem;
+}
+
+.product h2 {
+    margin-bottom: .5rem;
+}
+
+.product h3 {
+    color: var(--accent);
+
+    margin-bottom: 1rem;
+
+    font-family: "DM Sans", sans-serif;
+}
+
+.product p {
+    text-align: left;
+
+    margin-bottom: 1rem;
+
+    line-height: 1.8;
+}
+
+.product ul {
+    text-align: left;
+
+    margin-left: 1.25rem;
+
+    line-height: 1.8;
+}
