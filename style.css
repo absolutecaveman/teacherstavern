@@ -316,7 +316,7 @@ footer {
 }
 
 .blog-card img {
-    width: 100%;
+    width: 60%;
     height: 1600px;
 
     object-fit: cover;
